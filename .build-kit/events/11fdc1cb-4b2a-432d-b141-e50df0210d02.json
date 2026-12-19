@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-19T08:44:54.594Z",
+  "type": "iteration-closed",
+  "slice": "ca693965-c301-49f5-b860-c4e8b5238e1d",
+  "iteration": "277e766e-403c-479c-ad41-6adc56d2be71",
+  "status": "ok",
+  "kitType": "backend",
+  "boardId": "243dee23-665c-4b53-88ce-35e29097c64e",
+  "organizationId": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+  "meta": {
+    "agent_id": "b4eb1740-c6f8-480f-95e6-53ecfe9ac89f",
+    "agent_type": "BUILD",
+    "organization_id": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+    "board_id": "243dee23-665c-4b53-88ce-35e29097c64e"
+  },
+  "seq": 297,
+  "id": "11fdc1cb-4b2a-432d-b141-e50df0210d02"
+}

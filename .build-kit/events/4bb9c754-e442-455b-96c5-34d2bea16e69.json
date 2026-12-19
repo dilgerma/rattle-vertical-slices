@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-19T08:38:15.551Z",
+  "type": "attempt-failed",
+  "slice": "924ddd15-d2f6-41ed-bbc0-61ef4a17e612",
+  "reason": "no-outcome",
+  "status": "Planned",
+  "lastReply": "I couldn't build or verify the \"Complete Todo\" slice, so I recorded no status. The run loop will discard this attempt.\n\n`./scripts/build.sh` stops with \"No Docker image 'em-rattle-compiler'\". Only the eventmodelers backend and frontend images exist locally, and `cargo` and `bazel` aren't installed. Earlier attempts hit the same wall and estimated the image build at 4–6 hours and 32 GiB, so I didn't start it. The project also isn't a git repository, so there was nothing to commit.\n\nThe code from the earlier attempts is in place but has not been proved or run:\n- **Decision:** `src/slices/default/complete_todo.rt` accepts, or rejects with \"todo does not exist\" or \"already completed\". Its `ensures` contract ties to the spec in `specs/Lib.antt`.\n- **Handler and tests:** `src/slices/default/complete_todo_flow.rs` has one test per specification in `slice.json`.\n- **Assumption:** the event is untitled on the board (\"Event\"), so it is named `TodoCompleted`.\n\nTo finish, someone needs to build the image from `docker/Dockerfile`, or set `RATTLE_IMAGE` to an existing compiler image. Then run `./scripts/build.sh` and `./scripts/test.sh default::completetodo`.\n\n<promise>DONE</promise>\n\nThat marks the end of this iteration, not a finished slice.",
+  "meta": {
+    "agent_id": "b4eb1740-c6f8-480f-95e6-53ecfe9ac89f",
+    "agent_type": "BUILD",
+    "organization_id": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+    "board_id": "243dee23-665c-4b53-88ce-35e29097c64e"
+  },
+  "seq": 197,
+  "id": "4bb9c754-e442-455b-96c5-34d2bea16e69"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "924ddd15-d2f6-41ed-bbc0-61ef4a17e612",
+  "title": "Complete Todo",
+  "status": "Planned",
+  "sliceType": "STATE_CHANGE",
+  "chapterId": "9aff7f36-793c-47d8-a171-4fc74d1b8043",
+  "chapterTitle": "",
+  "ticketNumber": null,
+  "assignee": null,
+  "features": null,
+  "lastAttempt": {
+    "at": "2026-12-19T08:35:31.033Z",
+    "reason": "no-outcome",
+    "lastReply": "I could not build, prove or test \"Complete Todo\", so I did not mark it Done. The slice code from the earlier attempt is in place, but nothing has been verified.\n\n- **Blocker:** `./scripts/build.sh` stops because the `em-rattle-compiler` Docker image doesn't exist. Cargo and bazel aren't installed either. Building the image takes 4–6 hours and about 32 GiB of RAM, so I did not start it.\n- **No commit:** the project isn't a git repository.\n- **Code in place:**\n  - The `TodoCompleted { todo_id }` event in `src/events.rs`.\n  - The `complete_todo_decide` spec in `specs/Lib.antt`.\n  - The decision with its `ensures` contract in `src/slices/default/complete_todo.rt`.\n  - The handler and one sanity test in `src/slices/default/complete_todo_flow.rs`, registered in `src/slices/default/mod.rs`.\n- **Assumption:** the event on the board is untitled, so it is named `TodoCompleted` after the slice. That name is noted in a comment.\n- **Next step:** build the image from `docker/Dockerfile`, or set `RATTLE_IMAGE` to an existing compiler image. Then run `./scripts/build.sh` and `./scripts/test.sh default::completetodo`.\n\nI recorded the missing compiler as a limitation comment on the slice. The slice status is unchanged, so the run loop will discard this attempt.\n\n<promise>DONE</promise>\n\nThat marks the end of this iteration, not a finished slice.",
+    "branch": null,
+    "created": [],
+    "changed": ""
+  }
+}

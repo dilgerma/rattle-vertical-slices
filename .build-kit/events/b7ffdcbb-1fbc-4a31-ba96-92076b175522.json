@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-19T08:34:31.448Z",
+  "type": "info-recorded",
+  "kind": "limitation",
+  "text": "Add Todo written but unverified: em-rattle-compiler Docker image missing (build ~4-6h, ~32GiB RAM); no bazel/cargo locally; project not a git repo",
+  "slice": "bb1e0462-aa9f-49ae-9867-ea276a53b6cc",
+  "meta": {
+    "agent_id": "b4eb1740-c6f8-480f-95e6-53ecfe9ac89f",
+    "agent_type": "BUILD",
+    "organization_id": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+    "board_id": "243dee23-665c-4b53-88ce-35e29097c64e"
+  },
+  "seq": 65,
+  "id": "b7ffdcbb-1fbc-4a31-ba96-92076b175522"
+}

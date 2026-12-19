@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-19T08:45:09.621Z",
+  "type": "claimed",
+  "slice": "bb1e0462-aa9f-49ae-9867-ea276a53b6cc",
+  "ctx": "rattle-todo",
+  "title": "Add Todo",
+  "pid": 71749,
+  "base": null,
+  "cleanTree": null,
+  "kitDir": "/private/tmp/rattle/.build-kit",
+  "cwd": "/private/tmp/rattle/.build-kit",
+  "meta": {
+    "agent_id": "b4eb1740-c6f8-480f-95e6-53ecfe9ac89f",
+    "agent_type": "BUILD",
+    "organization_id": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+    "board_id": "243dee23-665c-4b53-88ce-35e29097c64e"
+  },
+  "seq": 310,
+  "id": "7d9ca170-40e8-4c62-adb3-c020cb33dfbf"
+}

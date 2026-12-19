@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-19T08:38:15.769Z",
+  "type": "blocked",
+  "slice": "924ddd15-d2f6-41ed-bbc0-61ef4a17e612",
+  "reason": "Ralph loop picked up this slice 5 times in a row without its status ever leaving \"Planned\" — the build agent kept declining to build it, or kept building it but its own status change kept getting reverted (e.g. a failed check). Auto-blocked to stop the loop from retrying it forever. Build agent's last reply: \"I couldn't build or verify the \"Complete Todo\" slice, so I recorded no status. The run loop will discard this attempt. `./scripts/build.sh` stops with \"No Docker image 'em-rattle-compiler'\". Only the eventmodelers backend and frontend images exist locally, and `cargo` and `bazel` aren't installed. Earlier attempts hit the same wall and estimated the image build at 4–6 hours and 32 GiB, so I didn't start it. The project also isn't a git repository, so there was nothing to commit. The code from th\"",
+  "meta": {
+    "agent_id": "b4eb1740-c6f8-480f-95e6-53ecfe9ac89f",
+    "agent_type": "BUILD",
+    "organization_id": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+    "board_id": "243dee23-665c-4b53-88ce-35e29097c64e"
+  },
+  "seq": 199,
+  "id": "a2777e06-4f01-4216-b520-bc32f1c0e465"
+}

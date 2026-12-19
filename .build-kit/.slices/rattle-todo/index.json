@@ -1,0 +1,46 @@
+{
+  "slices": [
+    {
+      "id": "ca693965-c301-49f5-b860-c4e8b5238e1d",
+      "slice": "Todo List",
+      "index": 0,
+      "contextName": "Rattle TODO",
+      "contextSlug": "rattle-todo",
+      "folder": "todolist",
+      "status": "InProgress",
+      "definition": {
+        "id": "ca693965-c301-49f5-b860-c4e8b5238e1d",
+        "title": "Todo List",
+        "status": "InProgress"
+      }
+    },
+    {
+      "id": "bb1e0462-aa9f-49ae-9867-ea276a53b6cc",
+      "slice": "Add Todo",
+      "index": 1,
+      "contextName": "Rattle TODO",
+      "contextSlug": "rattle-todo",
+      "folder": "addtodo",
+      "status": "Planned",
+      "definition": {
+        "id": "bb1e0462-aa9f-49ae-9867-ea276a53b6cc",
+        "title": "Add Todo",
+        "status": "Planned"
+      }
+    },
+    {
+      "id": "924ddd15-d2f6-41ed-bbc0-61ef4a17e612",
+      "slice": "Complete Todo",
+      "index": 2,
+      "contextName": "Rattle TODO",
+      "contextSlug": "rattle-todo",
+      "folder": "completetodo",
+      "status": "Planned",
+      "definition": {
+        "id": "924ddd15-d2f6-41ed-bbc0-61ef4a17e612",
+        "title": "Complete Todo",
+        "status": "Planned"
+      }
+    }
+  ]
+}

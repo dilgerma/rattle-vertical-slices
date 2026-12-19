@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-19T08:37:51.035Z",
+  "type": "iteration-started",
+  "slice": "924ddd15-d2f6-41ed-bbc0-61ef4a17e612",
+  "iteration": "e251b66f-f60b-457f-b823-0fccefa54ea0",
+  "title": "Complete Todo",
+  "kitType": "backend",
+  "boardId": "243dee23-665c-4b53-88ce-35e29097c64e",
+  "organizationId": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+  "meta": {
+    "agent_id": "b4eb1740-c6f8-480f-95e6-53ecfe9ac89f",
+    "agent_type": "BUILD",
+    "organization_id": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+    "board_id": "243dee23-665c-4b53-88ce-35e29097c64e"
+  },
+  "seq": 180,
+  "id": "6ecb30c6-6244-4e29-a528-f48559b4c09f"
+}

@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-19T08:34:46.159Z",
+  "type": "tool-call",
+  "slice": "924ddd15-d2f6-41ed-bbc0-61ef4a17e612",
+  "tool": "Bash",
+  "kitDir": "/private/tmp/rattle/.build-kit",
+  "cwd": "/private/tmp/rattle/.build-kit",
+  "meta": {
+    "agent_id": "b4eb1740-c6f8-480f-95e6-53ecfe9ac89f",
+    "agent_type": "BUILD",
+    "organization_id": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+    "board_id": "243dee23-665c-4b53-88ce-35e29097c64e"
+  },
+  "seq": 74,
+  "id": "4180ae78-acab-4642-9d09-ff58a656c7a5"
+}

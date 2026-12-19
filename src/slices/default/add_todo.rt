@@ -1,0 +1,11 @@
+// Slice: Add Todo. Spec (slice.json): given nothing, when AddTodo, then TodoAdded (same title, todoId).
+// There is no fact the outcome branches on, so the decision always accepts.
+// Assumption: String ids/titles are not provable yet, so the decision takes no payload; the
+// flow layer copies the command fields into the event.
+
+#[total]
+pub fn decide_add_todo() -> bool
+    ensures { result ≡ specs.add_todo_decide }
+{
+    true
+}

@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-19T08:37:03.345Z",
+  "type": "iteration-started",
+  "slice": "bb1e0462-aa9f-49ae-9867-ea276a53b6cc",
+  "iteration": "9a158a30-de51-4ed4-8c86-5491c982aabe",
+  "title": "Add Todo",
+  "kitType": "backend",
+  "boardId": "243dee23-665c-4b53-88ce-35e29097c64e",
+  "organizationId": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+  "meta": {
+    "agent_id": "b4eb1740-c6f8-480f-95e6-53ecfe9ac89f",
+    "agent_type": "BUILD",
+    "organization_id": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+    "board_id": "243dee23-665c-4b53-88ce-35e29097c64e"
+  },
+  "seq": 155,
+  "id": "d627793b-b11c-461e-8442-1389e34e8d72"
+}

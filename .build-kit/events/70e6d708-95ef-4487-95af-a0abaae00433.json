@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-19T08:36:24.175Z",
+  "type": "settled",
+  "slice": "ca693965-c301-49f5-b860-c4e8b5238e1d",
+  "status": "Planned",
+  "meta": {
+    "agent_id": "b4eb1740-c6f8-480f-95e6-53ecfe9ac89f",
+    "agent_type": "BUILD",
+    "organization_id": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+    "board_id": "243dee23-665c-4b53-88ce-35e29097c64e"
+  },
+  "seq": 128,
+  "id": "70e6d708-95ef-4487-95af-a0abaae00433"
+}

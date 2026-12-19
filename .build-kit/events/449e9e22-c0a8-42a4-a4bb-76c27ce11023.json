@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-19T08:46:46.308Z",
+  "type": "attempt-failed",
+  "slice": "924ddd15-d2f6-41ed-bbc0-61ef4a17e612",
+  "reason": "no-outcome",
+  "status": "Planned",
+  "lastReply": "I did not finish \"Complete Todo\". Nothing was proved or tested, so I recorded no status and the run loop will discard this attempt.\n\n- **Blocker:** The compiler can't run here. `./scripts/build.sh` needs the `em-rattle-compiler` Docker image, and that image isn't present. `cargo`, `bazel` and `rustc` aren't installed either. So neither `build.sh` nor `./scripts/test.sh rattle-todo::completetodo` can run.\n- **Code:** I changed nothing. The code from earlier attempts matches `slice.json` as far as I can tell:\n  - `src/events.rs` has the `TodoCompleted { todo_id }` variant, named by assumption because the event is untitled on the board.\n  - `complete_todo.rt` holds the decision with an `ensures` contract against `specs.complete_todo_decide` in `specs/Lib.antt`.\n  - `complete_todo_flow.rs` has the handler and three tests, one for each specification in `slice.json`.\n- **Not committed:** `/private/tmp/rattle` is not a git repository, so there was nothing to commit.\n- **Recorded:** I posted the limitation as a comment on the slice.\n- **To unblock:** Someone needs to build the `em-rattle-compiler` image from `docker/Dockerfile`. Earlier attempts estimated that at 4–6 hours and 32 GiB.\n\n<promise>DONE</promise>",
+  "meta": {
+    "agent_id": "b4eb1740-c6f8-480f-95e6-53ecfe9ac89f",
+    "agent_type": "BUILD",
+    "organization_id": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+    "board_id": "243dee23-665c-4b53-88ce-35e29097c64e"
+  },
+  "seq": 351,
+  "id": "449e9e22-c0a8-42a4-a4bb-76c27ce11023"
+}

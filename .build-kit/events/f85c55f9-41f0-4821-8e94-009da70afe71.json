@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-19T08:37:50.560Z",
+  "type": "attempt-failed",
+  "slice": "924ddd15-d2f6-41ed-bbc0-61ef4a17e612",
+  "reason": "no-outcome",
+  "status": "Planned",
+  "lastReply": "I rewrote \"Complete Todo\" to cover its three specifications, but I could not build, prove or test it. `./scripts/build.sh` stops because the `em-rattle-compiler` Docker image doesn't exist, and cargo and bazel aren't installed. Building the image takes hours, so I didn't start it. I did not record a status, so the run loop will discard this attempt. The project isn't a git repository, so nothing was committed.\n\nThe previous code assumed the slice had no specifications. It now has three, so I replaced it:\n\n- **Decision** (`src/slices/default/complete_todo.rt`): takes two facts, `added` and `completed`. It returns 0 to accept, 1 if the todo was never added, and 2 if it is already completed. The `ensures` contract ties it to `specs.complete_todo_decide`. This is the only part that would be proved, and it hasn't been.\n- **Spec** (`specs/Lib.antt`): `complete_todo_decide added completed = cond added (cond completed 2 0) 1`.\n- **Handler and tests** (`src/slices/default/complete_todo_flow.rs`): the handler works out `added` and `completed` for the todo id by comparing strings. It appends `TodoCompleted` on accept, or returns \"Todo does not exist\" or \"Todo is already completed\". There is one `#[test]` per specification, and none of them have run.\n- **Assumption:** the event is untitled on the board, so I kept the name `TodoCompleted`.\n\nI recorded the missing compiler as a limitation comment on the slice. To finish, build the image from `docker/Dockerfile` or set `RATTLE_IMAGE` to an existing compiler image. Then run `./scripts/build.sh` and `./scripts/test.sh default::completetodo`.\n\n<promise>DONE</promise>\n\nThat marks the end of this iteration, not a finished slice.",
+  "meta": {
+    "agent_id": "b4eb1740-c6f8-480f-95e6-53ecfe9ac89f",
+    "agent_type": "BUILD",
+    "organization_id": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+    "board_id": "243dee23-665c-4b53-88ce-35e29097c64e"
+  },
+  "seq": 178,
+  "id": "f85c55f9-41f0-4821-8e94-009da70afe71"
+}

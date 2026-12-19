@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-19T08:37:51.478Z",
+  "type": "claim-confirmed",
+  "slice": "924ddd15-d2f6-41ed-bbc0-61ef4a17e612",
+  "meta": {
+    "agent_id": "b4eb1740-c6f8-480f-95e6-53ecfe9ac89f",
+    "agent_type": "BUILD",
+    "organization_id": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+    "board_id": "243dee23-665c-4b53-88ce-35e29097c64e"
+  },
+  "seq": 182,
+  "id": "73a554e4-4caf-4ca8-a4d3-46b89316ef7f"
+}

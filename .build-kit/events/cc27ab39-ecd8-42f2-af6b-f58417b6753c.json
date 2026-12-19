@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-19T08:35:25.954Z",
+  "type": "info-recorded",
+  "kind": "limitation",
+  "text": "Complete Todo written (event, spec, decision, flow, test) but unverified: em-rattle-compiler image missing (4-6h/32GiB build), so build.sh/test.sh could not run",
+  "slice": "924ddd15-d2f6-41ed-bbc0-61ef4a17e612",
+  "meta": {
+    "agent_id": "b4eb1740-c6f8-480f-95e6-53ecfe9ac89f",
+    "agent_type": "BUILD",
+    "organization_id": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+    "board_id": "243dee23-665c-4b53-88ce-35e29097c64e"
+  },
+  "seq": 93,
+  "id": "cc27ab39-ecd8-42f2-af6b-f58417b6753c"
+}

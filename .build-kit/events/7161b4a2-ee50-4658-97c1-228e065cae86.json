@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-19T08:38:03.690Z",
+  "type": "attempt-failed",
+  "slice": "924ddd15-d2f6-41ed-bbc0-61ef4a17e612",
+  "reason": "no-outcome",
+  "status": "Planned",
+  "lastReply": "The slice isn't built or verified. The code is written, but I couldn't run `./scripts/build.sh` or `./scripts/test.sh default::completetodo`.\n\nThe build stops because the `em-rattle-compiler` Docker image doesn't exist. `cargo` and `bazel` aren't installed either. A previous attempt hit the same wall and put the image build at 4–6 hours, so I didn't start it. The project also isn't a git repository, so there is nothing to commit.\n\nThe code already in the repo covers all three specifications in `slice.json`:\n\n- **Decision:** `src/slices/default/complete_todo.rt` returns accept, \"todo does not exist\", or \"already completed\". Its `ensures` contract is tied to the spec in `specs/Lib.antt`, but it has not been proved.\n- **Handler and tests:** `src/slices/default/complete_todo_flow.rs` has one `#[test]` per specification, none of which have run.\n- **Assumption:** the event is untitled on the board, so I kept the name `TodoCompleted`.\n\nI recorded no status, so the run loop will discard this attempt. To finish, build the image from `docker/Dockerfile` or set `RATTLE_IMAGE` to an existing compiler image, then run both scripts.\n\n<promise>DONE</promise>\n\nThat marks the end of this iteration, not a finished slice.",
+  "meta": {
+    "agent_id": "b4eb1740-c6f8-480f-95e6-53ecfe9ac89f",
+    "agent_type": "BUILD",
+    "organization_id": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+    "board_id": "243dee23-665c-4b53-88ce-35e29097c64e"
+  },
+  "seq": 188,
+  "id": "7161b4a2-ee50-4658-97c1-228e065cae86"
+}

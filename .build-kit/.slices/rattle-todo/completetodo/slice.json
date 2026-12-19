@@ -1,0 +1,314 @@
+{
+  "lastAttempt": {
+    "at": "2026-12-19T08:51:43.222Z",
+    "reason": "no-outcome",
+    "lastReply": "I couldn't build or verify \"Complete Todo\", so I recorded no status and made no commit. The run loop will discard this attempt.\n\n- **Blocker:** `./scripts/build.sh` still stops with `No Docker image 'em-rattle-compiler'`. `cargo` and `bazel` aren't installed either. That means neither `build.sh` nor `./scripts/test.sh rattle-todo::completetodo` can run, so nothing was proved or tested.\n- **Code:** I changed nothing this time. Earlier attempts left the slice's `.rt` and `_flow.rs` files in `src/slices/default/`, and they are still unverified.\n- **No git:** `/private/tmp/rattle` isn't a git repository, so there was nothing to commit or merge.\n- **To unblock:** build the `em-rattle-compiler` image from `docker/Dockerfile`. Earlier attempts estimated that at 4–6 hours and 32 GiB. Then re-run the slice.\n\nEarlier attempts already recorded this limitation as a comment on the slice, so I didn't add another.\n\n<promise>NO_TASKS</promise>",
+    "branch": null,
+    "created": [],
+    "changed": ""
+  },
+  "status": "Planned",
+  "id": "924ddd15-d2f6-41ed-bbc0-61ef4a17e612",
+  "title": "Complete Todo",
+  "sliceType": "STATE_CHANGE",
+  "chapter": "Rattle TODO",
+  "chapterId": "9aff7f36-793c-47d8-a171-4fc74d1b8043",
+  "context": "Rattle TODO",
+  "commands": [
+    {
+      "id": "2f4b670b-ba91-4adc-8673-9f491a02056b",
+      "title": "Complete Todo",
+      "type": "COMMAND",
+      "fields": [
+        {
+          "name": "todoId",
+          "optional": false,
+          "showAttributes": false,
+          "technicalAttribute": false,
+          "query": false,
+          "generated": false,
+          "edited": false,
+          "idAttribute": false,
+          "tag": false,
+          "pii": false,
+          "type": "String",
+          "cardinality": "Single",
+          "subfields": []
+        }
+      ],
+      "dependencies": [
+        {
+          "id": "23a6ac1d-ccbc-4a3c-b075-6f3542281376",
+          "type": "INBOUND",
+          "title": "HTML Screen",
+          "elementType": "HTML_SCREEN"
+        },
+        {
+          "id": "865509ba-e9da-4ca9-a30b-b1391d429034",
+          "type": "OUTBOUND",
+          "title": "Todo Completed",
+          "elementType": "EVENT"
+        }
+      ],
+      "modelContext": "Rattle TODO",
+      "lane": "Interaction",
+      "aggregate": "default",
+      "aggregateDependencies": [],
+      "triggers": [],
+      "tags": [],
+      "slice": "Complete Todo",
+      "description": "",
+      "context": "INTERNAL",
+      "elementContext": "INTERNAL",
+      "listElement": false,
+      "todoList": false,
+      "createsAggregate": false,
+      "elementCopy": false,
+      "linkedId": "2f4b670b-ba91-4adc-8673-9f491a02056b",
+      "sketched": false,
+      "comments": []
+    }
+  ],
+  "events": [
+    {
+      "id": "865509ba-e9da-4ca9-a30b-b1391d429034",
+      "title": "Todo Completed",
+      "type": "EVENT",
+      "fields": [
+        {
+          "name": "todoId",
+          "optional": false,
+          "showAttributes": false,
+          "technicalAttribute": false,
+          "query": false,
+          "generated": false,
+          "edited": false,
+          "idAttribute": false,
+          "tag": false,
+          "pii": false,
+          "type": "String",
+          "cardinality": "Single",
+          "subfields": []
+        }
+      ],
+      "dependencies": [
+        {
+          "id": "2f4b670b-ba91-4adc-8673-9f491a02056b",
+          "type": "INBOUND",
+          "title": "Complete Todo",
+          "elementType": "COMMAND"
+        },
+        {
+          "id": "386b8374-3a0f-4963-a730-d536b92e1a34",
+          "type": "OUTBOUND",
+          "title": "Todo List",
+          "elementType": "READMODEL"
+        }
+      ],
+      "modelContext": "Rattle TODO",
+      "lane": "Swimlane",
+      "aggregate": "default",
+      "aggregateDependencies": [],
+      "triggers": [],
+      "tags": [],
+      "slice": "Complete Todo",
+      "description": "",
+      "context": "INTERNAL",
+      "elementContext": "INTERNAL",
+      "listElement": false,
+      "todoList": false,
+      "createsAggregate": false,
+      "elementCopy": false,
+      "linkedId": "865509ba-e9da-4ca9-a30b-b1391d429034",
+      "sketched": false,
+      "comments": []
+    }
+  ],
+  "readmodels": [],
+  "screens": [],
+  "processors": [],
+  "tables": [],
+  "specifications": [
+    {
+      "id": "7b0ca26b-bc6e-4095-a628-0d59e7927862",
+      "title": "Complete an open todo",
+      "chapter": "Rattle TODO",
+      "sliceName": "Complete Todo",
+      "vertical": false,
+      "expectEmptyList": false,
+      "examples": [],
+      "given": [
+        {
+          "id": "38b02c33-c836-4086-b53e-eef0bf00c3ea",
+          "title": "Todo Added",
+          "tags": [],
+          "index": 0,
+          "specRow": 0,
+          "type": "EVENT",
+          "fields": [
+            {
+              "name": "todoId",
+              "example": "todo-1"
+            },
+            {
+              "name": "title",
+              "example": "Buy milk"
+            }
+          ]
+        }
+      ],
+      "when": [
+        {
+          "id": "2f4b670b-ba91-4adc-8673-9f491a02056b",
+          "title": "Complete Todo",
+          "tags": [],
+          "index": 0,
+          "specRow": 0,
+          "type": "COMMAND",
+          "fields": [
+            {
+              "name": "todoId",
+              "example": "todo-1"
+            }
+          ]
+        }
+      ],
+      "then": [
+        {
+          "id": "865509ba-e9da-4ca9-a30b-b1391d429034",
+          "title": "Todo Completed",
+          "tags": [],
+          "index": 0,
+          "specRow": 0,
+          "type": "EVENT",
+          "fields": [
+            {
+              "name": "todoId",
+              "example": "todo-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db9ce0cd-c0ac-4cd6-9036-ecd7d880ccf5",
+      "title": "Reject completing an already completed todo",
+      "chapter": "Rattle TODO",
+      "sliceName": "Complete Todo",
+      "vertical": false,
+      "expectEmptyList": false,
+      "examples": [],
+      "given": [
+        {
+          "id": "38b02c33-c836-4086-b53e-eef0bf00c3ea",
+          "title": "Todo Added",
+          "tags": [],
+          "index": 0,
+          "specRow": 0,
+          "type": "EVENT",
+          "fields": [
+            {
+              "name": "todoId",
+              "example": "todo-1"
+            },
+            {
+              "name": "title",
+              "example": "Buy milk"
+            }
+          ]
+        },
+        {
+          "id": "865509ba-e9da-4ca9-a30b-b1391d429034",
+          "title": "Todo Completed",
+          "tags": [],
+          "index": 0,
+          "specRow": 0,
+          "type": "EVENT",
+          "fields": [
+            {
+              "name": "todoId",
+              "example": "todo-1"
+            }
+          ]
+        }
+      ],
+      "when": [
+        {
+          "id": "2f4b670b-ba91-4adc-8673-9f491a02056b",
+          "title": "Complete Todo",
+          "tags": [],
+          "index": 0,
+          "specRow": 0,
+          "type": "COMMAND",
+          "fields": [
+            {
+              "name": "todoId",
+              "example": "todo-1"
+            }
+          ]
+        }
+      ],
+      "then": [
+        {
+          "id": "8803b443-6116-4d1b-99ec-6f7170740000",
+          "title": "Reject completing an already completed todo",
+          "description": "Todo is already completed",
+          "type": "SPEC_ERROR",
+          "fields": []
+        }
+      ]
+    },
+    {
+      "id": "64695240-1d89-4483-990b-5a3a84206fb0",
+      "title": "Reject completing a todo that was never added",
+      "chapter": "Rattle TODO",
+      "sliceName": "Complete Todo",
+      "vertical": false,
+      "expectEmptyList": false,
+      "examples": [],
+      "given": [],
+      "when": [
+        {
+          "id": "2f4b670b-ba91-4adc-8673-9f491a02056b",
+          "title": "Complete Todo",
+          "tags": [],
+          "index": 0,
+          "specRow": 0,
+          "type": "COMMAND",
+          "fields": [
+            {
+              "name": "todoId",
+              "example": "todo-404"
+            }
+          ]
+        }
+      ],
+      "then": [
+        {
+          "id": "438c763f-1c44-4468-9680-f65f63d12c07",
+          "title": "Reject completing a todo that was never added",
+          "description": "Todo does not exist",
+          "type": "SPEC_ERROR",
+          "fields": []
+        }
+      ]
+    }
+  ],
+  "actors": [],
+  "aggregates": [],
+  "screenImages": [],
+  "comments": [
+    "[limitation] Complete Todo written but unbuilt/unproved: no em-rattle-compiler Docker image, no cargo/bazel; event untitled on board, assumed TodoCompleted",
+    "[limitation] Complete Todo matches slice.json (3 specs, 3 tests) but unverified: no em-rattle-compiler image, no cargo/bazel, not a git repo",
+    "[limitation] Complete Todo written (event, spec, decision, flow, test) but unverified: em-rattle-compiler image missing (4-6h/32GiB build), so build.sh/test.sh could not run",
+    "[limitation] Complete Todo rewritten for 3 specs (decision+spec+3 tests) but unverified: no em-rattle-compiler image, no cargo/bazel",
+    "[limitation] Complete Todo code present but unverified: no em-rattle-compiler image, no cargo/bazel, not a git repo",
+    "Slice \"Complete Todo\" was auto-blocked by the Ralph loop. Ralph loop picked up this slice 5 times in a row without its status ever leaving \"Planned\" — the build agent kept declining to build it, or kept building it but its own status change kept getting reverted (e.g. a failed check). Auto-blocked to stop the loop from retrying it forever. Build agent's last reply: \"I couldn't build or verify the \"Complete Todo\" slice, so I recorded no status. The run loop will discard this attempt. `./scripts/build.sh` stops with \"No Docker image 'em-rattle-compiler'\". Only the eventmodelers backend and frontend images exist locally, and `cargo` and `bazel` aren't installed. Earlier attempts hit the same wall and estimated the image build at 4–6 hours and 32 GiB, so I didn't start it. The project also isn't a git repository, so there was nothing to commit. The code from th\"",
+    "Slice \"Complete Todo\" was auto-blocked by the Ralph loop. Ralph loop picked up this slice 5 times in a row without its status ever leaving \"Planned\" — the build agent kept declining to build it, or kept building it but its own status change kept getting reverted (e.g. a failed check). Auto-blocked to stop the loop from retrying it forever. Build agent's last reply: \"I couldn't verify \"Complete Todo\", so I recorded no status and made no commit. The run loop will discard this attempt. - **Blocker:** `./scripts/build.sh` stops with `No Docker image 'em-rattle-compiler'`. `cargo`, `bazel` and `rustc` aren't installed either. Neither `build.sh` nor `./scripts/test.sh rattle-todo::completetodo` can run, so nothing was proved or tested. - **Code:** I changed nothing. Earlier attempts left `complete_todo.rt` and `complete_todo_flow.rs` in `src/slices/default/`. Acc\""
+  ],
+  "contextName": "Rattle TODO",
+  "chapterTitle": "Rattle TODO",
+  "ticketNumber": null,
+  "assignee": null,
+  "features": null
+}

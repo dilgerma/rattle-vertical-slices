@@ -1,0 +1,30 @@
+{
+  "chapters": [
+    {
+      "id": "9aff7f36-793c-47d8-a171-4fc74d1b8043",
+      "title": "Rattle TODO",
+      "lanes": [
+        {
+          "id": "0cb9c783-643a-40a0-9a0b-a1bf184a626c",
+          "label": "Actor",
+          "type": "actor"
+        },
+        {
+          "id": "f879acfe-9944-466d-a2bf-c27df9c1d979",
+          "label": "Interaction",
+          "type": "interaction"
+        },
+        {
+          "id": "26262ea6-6ad5-4e87-adc9-5307ded562b3",
+          "label": "Swimlane",
+          "type": "swimlane"
+        },
+        {
+          "id": "b19b3c25-f4f0-4e3f-af54-774dcd52bf4b",
+          "label": "Spec Lane",
+          "type": "spec"
+        }
+      ]
+    }
+  ]
+}

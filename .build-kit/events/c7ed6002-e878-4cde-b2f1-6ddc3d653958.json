@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-19T08:37:20.590Z",
+  "type": "blocked",
+  "slice": "bb1e0462-aa9f-49ae-9867-ea276a53b6cc",
+  "reason": "Ralph loop picked up this slice 5 times in a row without its status ever leaving \"Planned\" — the build agent kept declining to build it, or kept building it but its own status change kept getting reverted (e.g. a failed check). Auto-blocked to stop the loop from retrying it forever. Build agent's last reply: \"I couldn't verify the Add Todo slice, so I recorded no status. The run loop will discard this attempt, as it did last time. The Rattle compiler can't run on this machine. There is no `em-rattle-compiler` Docker image, and `bazel`, `cargo` and `rustc` aren't installed. `./scripts/build.sh` and `./scripts/test.sh default::addtodo` both exit before compiling anything, so the proof and the scenario test haven't run. The project's rules forbid claiming a state-change slice is verified without a passi\"",
+  "meta": {
+    "agent_id": "b4eb1740-c6f8-480f-95e6-53ecfe9ac89f",
+    "agent_type": "BUILD",
+    "organization_id": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+    "board_id": "243dee23-665c-4b53-88ce-35e29097c64e"
+  },
+  "seq": 165,
+  "id": "c7ed6002-e878-4cde-b2f1-6ddc3d653958"
+}

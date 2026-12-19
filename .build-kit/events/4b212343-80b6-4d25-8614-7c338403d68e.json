@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-19T08:44:31.271Z",
+  "type": "attempt-failed",
+  "slice": "ca693965-c301-49f5-b860-c4e8b5238e1d",
+  "reason": "no-outcome",
+  "status": "Planned",
+  "lastReply": "I can't verify the Todo List slice, so I recorded no status and made no commit.\n\n- **Checks:** `./scripts/build.sh` fails with \"No Docker image 'em-rattle-compiler'\". Neither `rustc` nor `bazel` is installed, so the tests have not run. This slice is a state view, so it is tested only and not proved either way.\n- **Code:** it is already in place from an earlier attempt and I made no changes. `project` in `src/slices/default/todolist_flow.rs` builds `TodoListRow { todo_id, title }` rows from `TodoAdded` events and removes a row on `TodoCompleted`. There is one test for each of the three specifications, plus an empty-history test.\n- **Assumption:** the board's untitled \"Event\" in the specs is treated as `TodoCompleted`. That variant already exists in `src/events.rs`.\n- **Git:** `/private/tmp/rattle` is not a git repository, so there was nothing to commit to.\n\nTo get this slice through, build the compiler image once from `docker/Dockerfile`, or run in an environment that already has it. Then run `./scripts/build.sh` and `./scripts/test.sh rattle-todo::todolist`.",
+  "meta": {
+    "agent_id": "b4eb1740-c6f8-480f-95e6-53ecfe9ac89f",
+    "agent_type": "BUILD",
+    "organization_id": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+    "board_id": "243dee23-665c-4b53-88ce-35e29097c64e"
+  },
+  "seq": 277,
+  "id": "4b212343-80b6-4d25-8614-7c338403d68e"
+}

@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-19T08:35:13.335Z",
+  "type": "attempt-failed",
+  "slice": "924ddd15-d2f6-41ed-bbc0-61ef4a17e612",
+  "reason": "no-outcome",
+  "status": "Planned",
+  "lastReply": "I wrote the Complete Todo slice, but I couldn't build, prove or test it, so I did not mark it Done.\n\n`./scripts/build.sh` stops at \"No Docker image 'em-rattle-compiler'\". Cargo and bazel aren't installed either. The slice is a state-change slice, so it needs the proof to count as done. The project also isn't a git repo, so I made no commit. I recorded the missing compiler as a limitation on the slice. I left the slice status unchanged, so the run loop will discard this attempt.\n\nWhat's written, following the same pattern as Add Todo:\n- **Event:** `TodoCompleted { todo_id }` in `src/events.rs`. The event on the board has the placeholder title \"Event\", so I named it after the slice. That name is my assumption and is noted in a comment.\n- **Spec:** `complete_todo_decide = true` in `specs/Lib.antt`. The slice has no specifications and no rules, so every command is accepted.\n- **Decision:** `src/slices/default/complete_todo.rt` has `decide_complete_todo()` with an `ensures` contract tied to that spec. It is not yet proved.\n- **Flow and test:** `src/slices/default/complete_todo_flow.rs` has the handler and one sanity test, since there are no scenarios to cover. The test has not been run.\n- **Registration:** both modules are added to `src/slices/default/mod.rs`.\n\nNothing is verified yet. Once the `em-rattle-compiler` image is built from `docker/Dockerfile`, run `./scripts/build.sh` and `./scripts/test.sh default::completetodo`.\n\n<promise>DONE</promise>\n\nThat signals the end of this iteration, not a finished slice.",
+  "meta": {
+    "agent_id": "b4eb1740-c6f8-480f-95e6-53ecfe9ac89f",
+    "agent_type": "BUILD",
+    "organization_id": "48b548e9-7c94-42f7-bd10-77578f9aa2ca",
+    "board_id": "243dee23-665c-4b53-88ce-35e29097c64e"
+  },
+  "seq": 83,
+  "id": "80e976b6-8949-4f52-add8-6de8a1c95ab1"
+}
