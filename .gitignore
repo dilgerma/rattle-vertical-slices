@@ -1,2 +1,5 @@
 .eventmodelers/
 .claude/settings.local.json
+.build-kit/events
+.build-kit/events.log
+.build-kit/events.seq

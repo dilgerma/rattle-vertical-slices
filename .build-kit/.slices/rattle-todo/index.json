@@ -7,12 +7,14 @@
       "contextName": "Rattle TODO",
       "contextSlug": "rattle-todo",
       "folder": "todolist",
-      "status": "InProgress",
+      "status": "Blocked",
       "definition": {
         "id": "ca693965-c301-49f5-b860-c4e8b5238e1d",
         "title": "Todo List",
-        "status": "InProgress"
-      }
+        "status": "Blocked"
+      },
+      "blockedReason": "Ralph loop picked up this slice 5 times in a row without its status ever leaving \"Planned\" — the build agent kept declining to build it, or kept building it but its own status change kept getting reverted (e.g. a failed check). Auto-blocked to stop the loop from retrying it forever. Build agent's last reply: \"I didn't finish the Todo List slice. The build can't run here, so I couldn't verify the code. I recorded no status and made no commit. - **Build:** `./scripts/build.sh` fails with `No Docker image 'em-rattle-compiler'`, and `rustc` and `bazel` aren't installed. `./scripts/test.sh rattle-todo::todolist` can't run either. - **Code:** The slice code is already committed on `main`, and I changed nothing. In `src/slices/default/todolist_flow.rs`, `project` adds a `TodoListRow { todo_id, title }` on `\"",
+      "blockedAt": "2026-12-19T08:52:59.081Z"
     },
     {
       "id": "bb1e0462-aa9f-49ae-9867-ea276a53b6cc",
@@ -21,12 +23,14 @@
       "contextName": "Rattle TODO",
       "contextSlug": "rattle-todo",
       "folder": "addtodo",
-      "status": "Planned",
+      "status": "Blocked",
       "definition": {
         "id": "bb1e0462-aa9f-49ae-9867-ea276a53b6cc",
         "title": "Add Todo",
-        "status": "Planned"
-      }
+        "status": "Blocked"
+      },
+      "blockedReason": "Ralph loop picked up this slice 5 times in a row without its status ever leaving \"Planned\" — the build agent kept declining to build it, or kept building it but its own status change kept getting reverted (e.g. a failed check). Auto-blocked to stop the loop from retrying it forever. Build agent's last reply: \"I did not verify or commit the Add Todo slice, and I recorded no status. - **Build gate:** `./scripts/build.sh` stops immediately with `No Docker image 'em-rattle-compiler'`. `bazel`, `cargo` and `rustc` aren't installed either. The proof and the scenario test haven't run. - **Code:** the slice is already committed, so I changed nothing. `decide_add_todo` is in `src/slices/default/add_todo.rt`, and the handler and scenario test are in `add_todo_flow.rs`. `git status` shows no changes under `src`\"",
+      "blockedAt": "2026-12-19T08:53:58.338Z"
     },
     {
       "id": "924ddd15-d2f6-41ed-bbc0-61ef4a17e612",
@@ -35,12 +39,14 @@
       "contextName": "Rattle TODO",
       "contextSlug": "rattle-todo",
       "folder": "completetodo",
-      "status": "Planned",
+      "status": "Blocked",
       "definition": {
         "id": "924ddd15-d2f6-41ed-bbc0-61ef4a17e612",
         "title": "Complete Todo",
-        "status": "Planned"
-      }
+        "status": "Blocked"
+      },
+      "blockedReason": "Ralph loop picked up this slice 5 times in a row without its status ever leaving \"Planned\" — the build agent kept declining to build it, or kept building it but its own status change kept getting reverted (e.g. a failed check). Auto-blocked to stop the loop from retrying it forever. Build agent's last reply: \"The build environment is still missing, so I can't build or verify this slice, and the earlier attempts hit the same wall. I made no changes, recorded no status, and made no commit. The run loop will discard this attempt. - **Blocker:** `./scripts/build.sh` fails with `No Docker image 'em-rattle-compiler'`. `cargo` and `bazel` aren't installed either. Without them, the proofs can't be built and `./scripts/test.sh rattle-todo::completetodo` can't run. - **Code:** `complete_todo.rt` and `complete_\"",
+      "blockedAt": "2026-12-19T08:54:39.283Z"
     }
   ]
 }

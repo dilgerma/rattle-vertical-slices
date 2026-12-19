@@ -1,13 +1,5 @@
 {
-  "lastAttempt": {
-    "at": "2026-12-19T08:51:43.222Z",
-    "reason": "no-outcome",
-    "lastReply": "I couldn't build or verify \"Complete Todo\", so I recorded no status and made no commit. The run loop will discard this attempt.\n\n- **Blocker:** `./scripts/build.sh` still stops with `No Docker image 'em-rattle-compiler'`. `cargo` and `bazel` aren't installed either. That means neither `build.sh` nor `./scripts/test.sh rattle-todo::completetodo` can run, so nothing was proved or tested.\n- **Code:** I changed nothing this time. Earlier attempts left the slice's `.rt` and `_flow.rs` files in `src/slices/default/`, and they are still unverified.\n- **No git:** `/private/tmp/rattle` isn't a git repository, so there was nothing to commit or merge.\n- **To unblock:** build the `em-rattle-compiler` image from `docker/Dockerfile`. Earlier attempts estimated that at 4–6 hours and 32 GiB. Then re-run the slice.\n\nEarlier attempts already recorded this limitation as a comment on the slice, so I didn't add another.\n\n<promise>NO_TASKS</promise>",
-    "branch": null,
-    "created": [],
-    "changed": ""
-  },
-  "status": "Planned",
+  "status": "Blocked",
   "id": "924ddd15-d2f6-41ed-bbc0-61ef4a17e612",
   "title": "Complete Todo",
   "sliceType": "STATE_CHANGE",
@@ -250,7 +242,7 @@
       ],
       "then": [
         {
-          "id": "8803b443-6116-4d1b-99ec-6f7170740000",
+          "id": "639c342a-776c-44a0-b3c1-4b83d95c1de9",
           "title": "Reject completing an already completed todo",
           "description": "Todo is already completed",
           "type": "SPEC_ERROR",
@@ -285,7 +277,7 @@
       ],
       "then": [
         {
-          "id": "438c763f-1c44-4468-9680-f65f63d12c07",
+          "id": "ad4b7f26-7836-40eb-b495-1dce88ed2f44",
           "title": "Reject completing a todo that was never added",
           "description": "Todo does not exist",
           "type": "SPEC_ERROR",
@@ -310,5 +302,7 @@
   "chapterTitle": "Rattle TODO",
   "ticketNumber": null,
   "assignee": null,
-  "features": null
+  "features": null,
+  "blockedReason": "Ralph loop picked up this slice 5 times in a row without its status ever leaving \"Planned\" — the build agent kept declining to build it, or kept building it but its own status change kept getting reverted (e.g. a failed check). Auto-blocked to stop the loop from retrying it forever. Build agent's last reply: \"The build environment is still missing, so I can't build or verify this slice, and the earlier attempts hit the same wall. I made no changes, recorded no status, and made no commit. The run loop will discard this attempt. - **Blocker:** `./scripts/build.sh` fails with `No Docker image 'em-rattle-compiler'`. `cargo` and `bazel` aren't installed either. Without them, the proofs can't be built and `./scripts/test.sh rattle-todo::completetodo` can't run. - **Code:** `complete_todo.rt` and `complete_\"",
+  "blockedAt": "2026-12-19T08:54:39.283Z"
 }
