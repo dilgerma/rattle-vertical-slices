@@ -4,8 +4,4 @@
 #[derive(Clone, Debug, PartialEq)]
 pub enum Event {
     // e.g. CustomerRegistered { customer_id: String, email: String },
-    // Assumption: fields mirror the Todo List read model (Add Todo slice not yet loaded).
-    TodoAdded { todo_id: String, title: String },
-    // Assumption: the board event is untitled ("Event"); named TodoCompleted after its slice.
-    TodoCompleted { todo_id: String },
 }
